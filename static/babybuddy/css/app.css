@@ -13407,6 +13407,164 @@ h2 .btn-success:focus,
   font-size: 0.75rem;
 }
 
+.feeding-recent {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+.feeding-recent .fr-readout {
+  flex: 0 0 auto;
+  min-width: 88px;
+}
+.feeding-recent .fr-total {
+  font-family: "Bricolage Grotesque", Inter, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.feeding-recent .fr-count {
+  margin-top: 4px;
+  font-size: 13px;
+  color: #3f4654;
+}
+.feeding-recent .fr-when {
+  font-size: 13px;
+  color: #6b7589;
+}
+.feeding-recent .fr-when.is-selected {
+  font-weight: 600;
+  color: #862fe7;
+}
+.feeding-recent .fr-chart {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.feeding-recent .fr-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 5px;
+}
+.feeding-recent .fr-cell {
+  display: flex;
+  flex: 1 1 0;
+  justify-content: center;
+  min-width: 0;
+}
+.feeding-recent .fr-bars {
+  position: relative;
+  height: 52px;
+}
+.feeding-recent .fr-bars .fr-cell {
+  height: 100%;
+}
+.feeding-recent .fr-avg {
+  position: absolute;
+  right: 0;
+  left: 0;
+  border-top: 1px dashed rgba(134, 47, 231, 0.6);
+  pointer-events: none;
+}
+.feeding-recent .fr-n {
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #6b7589;
+  font-variant-numeric: tabular-nums;
+  transition: color 120ms ease;
+}
+.feeding-recent .fr-days {
+  margin-top: 5px;
+}
+.feeding-recent .fr-day {
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #6b7589;
+  transition: color 120ms ease;
+}
+.feeding-recent .fr-day.is-today {
+  position: relative;
+}
+.feeding-recent .fr-day.is-today::after {
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  width: 3px;
+  height: 3px;
+  margin-left: -1.5px;
+  border-radius: 50%;
+  background-color: #d8e0ea;
+  content: "";
+}
+.feeding-recent .fr-bar {
+  display: block;
+  width: 100%;
+  max-width: 14px;
+  min-height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #862fe7, #ebdafd);
+  opacity: 0.34;
+  transition: opacity 120ms ease;
+}
+.feeding-recent .fr-hit {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 0 2px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  cursor: pointer;
+  appearance: none;
+}
+.feeding-recent .fr-hit:focus {
+  outline: none;
+}
+.feeding-recent .fr-hit:focus-visible {
+  outline: 2px solid #862fe7;
+  outline-offset: 2px;
+}
+.feeding-recent .fr-hit:hover .fr-bar {
+  opacity: 0.62;
+}
+.feeding-recent .fr-cell.is-active .fr-bar,
+.feeding-recent .fr-cell.is-active .fr-hit:hover .fr-bar {
+  opacity: 1;
+}
+.feeding-recent .fr-cell.is-active .fr-n,
+.feeding-recent .fr-cell.is-active .fr-day {
+  color: #862fe7;
+}
+.feeding-recent .fr-cell.is-active .fr-day.is-today::after {
+  background-color: #862fe7;
+}
+.feeding-recent .fr-avg-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 9px;
+  font-size: 12px;
+  color: #6b7589;
+  font-variant-numeric: tabular-nums;
+}
+.feeding-recent .fr-avg-swatch {
+  flex: 0 0 auto;
+  width: 14px;
+  border-top: 1px dashed rgba(134, 47, 231, 0.6);
+}
+@media (prefers-reduced-motion: reduce) {
+  .feeding-recent .fr-bar,
+  .feeding-recent .fr-n,
+  .feeding-recent .fr-day {
+    transition: none;
+  }
+}
+
 .card-dashboard .progress {
   height: 22px;
   border-radius: 50rem;
